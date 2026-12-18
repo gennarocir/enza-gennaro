@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enza e Gennaro sposi</title>
+<meta name="claude:search" content="Invito di matrimonio online per gli invitati di Enza e Gennaro, 17 settembre 2027: conto alla rovescia, programma della giornata con la messa al Santuario di Maria Santissima dell'Abbondanza a Marzano di Nola e il ricevimento al Refolo di Riardo tra i noccioleti, indicazioni stradali, info pratiche, lista nozze con IBAN, link per caricare le foto, conferma della presenza entro il 17 agosto e alberghi nei dintorni. Si apre con un'illustrazione animata degli sposi in Vespa tra colline e noccioleti al tramonto.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Caveat:wght@600;700&family=Nunito:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff9f1,#16131c);--ink:light-dark(#2b2140,#f4eee6);--soft:light-dark(#6b5f74,#b9aec3);
+--card:light-dark(#ffffff,#221d2b);--line:light-dark(#eadfce,#3a3245);
+--leaf:light-dark(#4f7d3f,#8cc274);--leafbg:light-dark(#3f6a35,#1d2b1b);
+--coral:#e8505b;--sun:#ffe066;--mint:#7fd1c7;--plum:#2b2140}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+img{max-width:100%}
+.band{padding-block:clamp(40px,6vw,80px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+h2{font-family:Shrikhand,cursive;font-weight:400;font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0 0 .4em}
+.hand{font-family:Caveat,cursive;font-weight:700}
+.lead{font-size:18px;color:var(--soft);max-width:62ch;margin:0 0 28px}
+
+nav{position:sticky;top:0;z-index:5;background:var(--plum);color:#fff}
+nav .scroll{display:flex;gap:6px;max-width:1180px;margin:0 auto;padding:8px max(5vw,16px);overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;text-decoration:none;font-weight:800;font-size:15px;padding:10px 14px;border-radius:30px;min-height:44px;display:flex;align-items:center}
+nav a:hover,nav a:focus-visible{background:rgba(255,255,255,.14)}
+nav a.go{background:var(--coral)}
+nav .brand{font-family:Shrikhand,cursive;font-weight:400;font-size:18px;margin-right:auto;padding-left:0}
+
+#hero{position:relative;overflow:hidden;background:#4f6fa8;min-height:min(92vh,820px);display:flex;flex-direction:column}
+#hero svg.scene{position:absolute;inset:0;width:100%;height:100%}
+.htext{position:relative;z-index:2;text-align:center;color:#fff;padding:clamp(28px,5vh,56px) 16px 0}
+.htext h1{font-family:Shrikhand,cursive;font-weight:400;font-size:clamp(44px,9vw,96px);line-height:1.05;margin:0;text-shadow:5px 5px 0 var(--plum)}
+.htext h1 span{color:var(--sun)}
+.htext .hand{font-size:clamp(30px,5vw,46px);display:block;margin-top:4px;text-shadow:2px 2px 0 rgba(43,33,64,.55)}
+.when{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;margin-top:14px;background:rgba(43,33,64,.78);padding:10px 22px;border-radius:40px;font-weight:800;font-size:17px}
+.when b{color:var(--sun)}
+
+#giorno{background:var(--plum);color:#fff}
+.dgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-top:8px}
+.dbox{background:rgba(255,255,255,.07);border-radius:22px;padding:22px 24px}
+.dbox small{display:block;color:#d9cfe6;font-weight:800;font-size:15px}
+.dbox strong{display:block;font-size:clamp(26px,3.4vw,36px);line-height:1.15;font-weight:900;margin-top:4px}
+.dbox.big strong{font-family:Shrikhand,cursive;font-weight:400;font-size:clamp(46px,7vw,76px);color:var(--sun);line-height:1}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;border-radius:40px;font-weight:900;text-decoration:none;border:3px solid var(--plum);background:var(--sun);color:var(--plum);box-shadow:4px 4px 0 var(--plum);font:inherit;font-weight:900;cursor:pointer}
+#giorno .btn{border-color:#fff;box-shadow:4px 4px 0 #000}
+.btn.alt{background:#fff}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+
+#luogo{background:var(--leafbg);color:#fff}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(24px,4vw,56px);align-items:center}
+#luogo .lead{color:#dbe9d2}
+.facts{list-style:none;padding:0;margin:0 0 6px;display:grid;gap:10px}
+.facts li{display:flex;gap:12px;align-items:baseline}
+.facts li::before{content:"";flex:none;width:12px;height:12px;border-radius:50%;background:var(--sun);transform:translateY(1px)}
+.road{display:grid;gap:14px}
+.step{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;background:rgba(255,255,255,.08);border-radius:18px;padding:16px 18px}
+.step b{font-size:18px}
+.step span{grid-column:2;color:#dbe9d2}
+.step i{font-style:normal;grid-row:span 2;width:44px;height:44px;border-radius:50%;background:var(--sun);color:var(--plum);display:grid;place-items:center;font-weight:900}
+.note{font-size:14px;color:var(--soft);margin-top:14px}
+#luogo .note{color:#c4d8b8}
+
+.hotels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.hotel{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:20px 22px;display:flex;flex-direction:column;gap:8px}
+.hotel h3{margin:0;font-size:20px;line-height:1.2;font-weight:900}
+.hotel .where{font-weight:800;color:var(--leaf)}
+.hotel p{margin:0;color:var(--soft);font-size:16px}
+.bar{height:10px;border-radius:10px;background:var(--line);overflow:hidden;margin-top:auto}
+.bar div{height:100%;background:var(--coral);border-radius:10px}
+.min{display:flex;justify-content:space-between;font-size:14px;font-weight:800}
+.hotel a{font-weight:900;color:var(--coral);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+
+#rsvp{background:var(--sun);color:var(--plum)}
+#rsvp .lead{color:#5a4a2a}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;background:#fff;border:3px solid var(--plum);border-radius:26px;padding:clamp(18px,3vw,32px);box-shadow:8px 8px 0 var(--plum);color:var(--plum)}
+label{display:grid;gap:6px;font-weight:800;font-size:15px}
+input,select,textarea{font:inherit;font-size:16px;min-height:48px;border:2px solid #d9cfc2;border-radius:14px;padding:10px 14px;background:#fffdf8;color:#2b2140}
+textarea{min-height:90px;resize:vertical}
+.full{grid-column:1/-1}
+.seg{display:flex;flex-wrap:wrap;gap:10px}
+.seg label{display:flex;align-items:center;gap:8px;border:2px solid #d9cfc2;border-radius:30px;padding:8px 16px;min-height:48px;cursor:pointer;font-size:16px}
+.seg input{min-height:0;width:20px;height:20px;accent-color:var(--coral)}
+#out{white-space:pre-wrap;background:#fff7d6;border-radius:16px;padding:14px 16px;font-size:16px;margin:0}
+#msg{font-weight:800;min-height:1.5em;margin:0}
+
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px}
+.info div{border-top:4px solid var(--coral);padding-top:12px}
+.info h3{margin:0 0 4px;font-size:19px;font-weight:900}
+.info p{margin:0;color:var(--soft)}
+
+.ptitle{font-family:Caveat,cursive;font-size:clamp(34px,4.5vw,44px);font-weight:700;color:var(--sun);margin:40px 0 10px}
+.prog{list-style:none;padding:0;margin:0;display:grid;gap:14px;max-width:760px}
+.prog li{display:grid;grid-template-columns:110px 1fr;gap:16px;align-items:start;background:rgba(255,255,255,.07);border-radius:22px;padding:18px 22px}
+.prog time{font-family:Shrikhand,cursive;font-size:32px;line-height:1.1;color:var(--sun)}
+.prog b{display:block;font-size:20px}
+.prog span{display:block;color:#d9cfe6}
+.prog a{display:inline-flex;align-items:center;min-height:44px;font-weight:900;color:var(--mint)}
+.prog li.move{background:none;border:2px dashed rgba(255,255,255,.25)}
+.prog li.move time{color:var(--mint)}
+#lista{background:light-dark(#e7f5f1,#18272a)}
+.iban{display:grid;gap:14px;max-width:560px;background:var(--card);border:3px solid var(--plum);border-radius:26px;padding:clamp(18px,3vw,28px);box-shadow:8px 8px 0 var(--plum)}
+.iban small,.photo small{display:block;font-weight:800;color:var(--soft);font-size:15px}
+.iban strong{font-size:20px}
+.code{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:.04em;overflow-wrap:anywhere}
+.iban .btn{justify-self:start;margin-top:4px}
+#ibanMsg{margin:0;font-weight:800;min-height:1.5em}
+.must{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;background:var(--plum);color:#fff;border-radius:18px;padding:14px 18px;font-size:18px;margin:0 0 20px;max-width:760px}
+.must span{background:var(--coral);border-radius:30px;padding:4px 14px;font-weight:900;text-transform:uppercase;letter-spacing:.06em;font-size:14px}
+.must b{color:var(--sun)}
+.must em{font-style:normal}
+#foto{background:var(--plum);color:#fff}
+#foto .lead{color:#d9cfe6}
+.photo{background:rgba(255,255,255,.08);border-radius:26px;padding:24px;display:grid;gap:8px;justify-items:start}
+.photo small{color:#d9cfe6}
+.photo strong{font-size:30px;color:var(--sun)}
+.photo .btn{margin-top:8px;border-color:#fff;box-shadow:4px 4px 0 #000}
+@media(max-width:600px){.prog li{grid-template-columns:1fr;gap:4px}}
+footer{background:var(--plum);color:#fff;text-align:center}
+footer .hand{font-size:clamp(30px,5vw,44px);display:block}
+footer p{margin:4px 0 0;color:#d9cfe6}
+
+.bob{animation:bob .45s ease-in-out infinite alternate}
+.spin{animation:spin .6s linear infinite;transform-box:fill-box;transform-origin:center}
+.can{animation:can .3s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+.float{animation:float 3.2s ease-in infinite}
+@keyframes bob{to{transform:translateY(5px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes can{to{transform:translateY(-10px) rotate(25deg)}}
+@keyframes float{0%{transform:translateY(0);opacity:0}15%{opacity:1}100%{transform:translateY(-140px);opacity:0}}
+@media (prefers-reduced-motion:reduce){.bob,.spin,.can,.float{animation:none}html{scroll-behavior:auto}}
+#rider{transform-box:view-box;transform-origin:600px 670px}
+@media(max-width:600px){.when{font-size:15px;padding:10px 16px}#rider{transform:scale(.74)}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Sezioni"><div class="scroll">
+<a class="brand" href="#hero">E &amp; G</a>
+<a href="#giorno">Programma</a>
+<a href="#luogo">Il Refolo</a>
+<a href="#info">Info pratiche</a>
+<a href="#lista">Lista nozze</a>
+<a href="#foto">Foto</a>
+<a href="#dormire">Dove dormire</a>
+<a class="go" href="#rsvp">Conferma</a>
+</div></nav>
+
+<header id="hero">
+<svg class="scene" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4f6fa8"/><stop offset=".35" stop-color="#9a8ab8"/><stop offset=".62" stop-color="#ef9f84"/><stop offset=".8" stop-color="#ffc98c"/></linearGradient>
+<radialGradient id="sunG"><stop offset="0" stop-color="#fff6c2"/><stop offset=".6" stop-color="#ffd36b"/><stop offset="1" stop-color="#ffb04f"/></radialGradient>
+<linearGradient id="roadG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5d5966"/><stop offset="1" stop-color="#3f3c48"/></linearGradient>
+</defs>
+<rect width="1200" height="800" fill="url(#sky)"/>
+<circle cx="860" cy="430" r="120" fill="#ffd37a" opacity=".35"/>
+<circle cx="860" cy="430" r="80" fill="url(#sunG)"/>
+<g fill="#fff4ec" opacity=".75">
+<path d="M90 250h170a26 26 0 0 0-20-40 34 34 0 0 0-62-14 30 30 0 0 0-56 10 22 22 0 0 0-32 44z"/>
+<path d="M900 200h150a22 22 0 0 0-18-34 30 30 0 0 0-54-12 26 26 0 0 0-48 8 20 20 0 0 0-30 38z"/>
+</g>
+<path d="M0 470 C120 450 210 400 330 395 C420 392 470 330 560 300 C640 275 700 330 760 360 C840 400 960 410 1060 430 C1120 440 1170 450 1200 455 V800 H0Z" fill="#8f97b6"/>
+<path d="M0 500 C160 470 300 485 430 470 C560 455 700 480 820 470 C960 458 1080 470 1200 480 V800 H0Z" fill="#7da474"/>
+<path d="M0 535 C180 515 380 530 560 520 C760 508 980 525 1200 515 V800 H0Z" fill="#6c9a57"/>
+<g id="grove"></g>
+<rect y="662" width="1200" height="10" fill="#f2efe6"/>
+<rect y="672" width="1200" height="128" fill="url(#roadG)"/>
+<g fill="#f6d66b"><rect x="40" y="735" width="90" height="10" rx="4"/><rect x="230" y="735" width="90" height="10" rx="4"/><rect x="420" y="735" width="90" height="10" rx="4"/><rect x="610" y="735" width="90" height="10" rx="4"/><rect x="800" y="735" width="90" height="10" rx="4"/><rect x="990" y="735" width="90" height="10" rx="4"/></g>
+
+<g id="rider"><g transform="translate(372 400) scale(.62)">
+ <g class="hearts" fill="#ff5c7a">
+  <path class="float" d="M260 -40c-10-14-34-6-26 12l26 22 26-22c8-18-16-26-26-12z"/>
+  <path class="float" style="animation-delay:1.1s" d="M330 -10c-8-11-27-5-21 10l21 18 21-18c6-15-13-21-21-10z"/>
+  <path class="float" style="animation-delay:2.2s" d="M190 0c-8-11-27-5-21 10l21 18 21-18c6-15-13-21-21-10z"/>
+ </g>
+ <path d="M48 318 Q10 380 -28 386" stroke="#f2efe6" stroke-width="4" fill="none"/>
+ <path d="M48 318 Q-30 400 -108 390" stroke="#f2efe6" stroke-width="4" fill="none"/>
+ <g class="can"><rect x="-52" y="384" width="44" height="58" rx="5" fill="#cfd3da" stroke="#2b2140" stroke-width="4" transform="rotate(-80 -30 413)"/><rect x="-52" y="402" width="44" height="20" fill="#e8505b" transform="rotate(-80 -30 413)"/></g>
+ <g class="can" style="animation-delay:.15s"><rect x="-132" y="384" width="44" height="58" rx="5" fill="#cfd3da" stroke="#2b2140" stroke-width="4" transform="rotate(80 -110 413)"/><rect x="-132" y="402" width="44" height="20" fill="#ffe066" transform="rotate(80 -110 413)"/></g>
+ <g class="bob">
+  <path d="M175 60 Q215 40 262 62 L280 215 L160 215 Z" fill="#6b3a26"/>
+  <path d="M268 50 Q320 30 372 52 L386 215 L262 215 Z" fill="#f7f5ef" stroke="#d9d4c7" stroke-width="3"/>
+  <path d="M300 205 Q380 196 435 225 L448 318" stroke="#b89d63" stroke-width="40" fill="none" stroke-linecap="round"/>
+  <path d="M245 85 Q300 120 340 120" stroke="#e0a98a" stroke-width="22" fill="none" stroke-linecap="round"/>
+  <path d="M355 70 Q420 70 478 52" stroke="#f7f5ef" stroke-width="30" fill="none" stroke-linecap="round"/>
+  <image href="img/enza.png" x="126" y="-150" width="182" height="225"/>
+  <image href="img/gennaro.png" x="246" y="-176" width="149" height="230"/>
+  <image href="img/cane.png" x="556" y="-84" width="145" height="200"/>
+  <path d="M552 70 L690 70 L676 160 L566 160 Z" fill="#c99a5b" stroke="#8a6436" stroke-width="5"/>
+  <path d="M556 95 L688 95 M560 120 L684 120 M563 142 L680 142 M590 70 L594 160 M622 70 L622 160 M654 70 L650 160" stroke="#8a6436" stroke-width="3"/>
+  <path d="M40 335 C30 250 110 205 230 208 L345 212 C365 260 372 300 380 338 L300 338 C280 290 230 270 170 272 C110 274 75 305 70 338 Z" fill="#7fd1c7" stroke="#2b2140" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M80 270 C120 236 180 228 240 230" stroke="#c4f0ea" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <path d="M135 215 C140 188 200 182 330 190 C352 192 356 214 340 216 Z" fill="#7b4a2e" stroke="#2b2140" stroke-width="5"/>
+  <rect x="330" y="318" width="160" height="26" rx="8" fill="#7fd1c7" stroke="#2b2140" stroke-width="6"/>
+  <path d="M470 340 C455 250 470 160 520 115 L560 112 C590 190 600 280 600 342 Z" fill="#7fd1c7" stroke="#2b2140" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M500 300 C495 230 505 170 530 140" stroke="#c4f0ea" stroke-width="9" fill="none" stroke-linecap="round"/>
+  <path d="M540 115 L520 50" stroke="#2b2140" stroke-width="14" stroke-linecap="round"/>
+  <path d="M468 50 L560 44" stroke="#2b2140" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="486" cy="50" r="15" fill="#d9a07f"/>
+  <circle cx="566" cy="56" r="26" fill="#ffe680" stroke="#2b2140" stroke-width="6"/>
+  <path d="M500 362 C510 300 610 300 625 362" fill="#7fd1c7" stroke="#2b2140" stroke-width="6"/>
+  <rect x="40" y="345" width="70" height="16" rx="8" fill="#a9a4b3" stroke="#2b2140" stroke-width="4"/>
+ </g>
+ <circle cx="170" cy="385" r="58" fill="#26222e"/><circle cx="170" cy="385" r="30" fill="#d8d4dd"/>
+ <path class="spin" d="M170 360 L170 410 M145 385 L195 385" stroke="#8b8698" stroke-width="6"/>
+ <circle cx="562" cy="385" r="58" fill="#26222e"/><circle cx="562" cy="385" r="30" fill="#d8d4dd"/>
+ <path class="spin" d="M562 360 L562 410 M537 385 L587 385" stroke="#8b8698" stroke-width="6"/>
+</g></g>
+</svg>
+<div class="htext">
+<h1>Enza <span>&amp;</span> Gennaro</h1>
+<span class="hand">...sì, è vero: ci sposiamo!</span>
+<div class="when"><b>17 settembre 2027</b></div>
+</div>
+</header>
+
+<section id="giorno" class="band"><div class="wrap">
+<h2>Il grande giorno</h2>
+<div class="dgrid">
+<div class="dbox big"><small>Mancano</small><strong id="days">—</strong><small id="dlabel">giorni</small></div>
+<div class="dbox"><small>Quando</small><strong>17 settembre 2027</strong></div>
+</div>
+<h3 class="ptitle">Il programma</h3>
+<ol class="prog">
+<li><time>15:00</time><div><b>Santa Messa</b><span>Santuario di Maria Santissima dell'Abbondanza, Marzano di Nola (NA)</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Santuario%20di%20Maria%20Santissima%20dell%27Abbondanza%20Marzano%20di%20Nola" target="_blank" rel="noopener">Vedi sulla mappa</a></div></li>
+<li class="move"><time aria-hidden="true">···</time><div><b>Tutti in macchina!</b><span>Dopo la messa ci spostiamo al Refolo, a Riardo: circa un'ora di strada.</span></div></li>
+<li><time>18:00</time><div><b>Ingresso al Refolo</b><span>Cena all'aperto e festa tra i noccioleti, a Riardo (CE)</span><a href="https://www.google.com/maps/search/?api=1&amp;query=41.268528%2C14.119546" target="_blank" rel="noopener">Vedi sulla mappa</a></div></li>
+</ol>
+<div class="btns">
+<a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Matrimonio%20Enza%20%26%20Gennaro&amp;dates=20270917T130000Z/20270917T220000Z&amp;location=Santuario%20di%20Maria%20Santissima%20dell%27Abbondanza%2C%20Marzano%20di%20Nola&amp;details=Ore%2015%3A00%20Santa%20Messa%20al%20Santuario%20di%20Maria%20Santissima%20dell%27Abbondanza%2C%20Marzano%20di%20Nola.%20Ore%2018%3A00%20ricevimento%20al%20Refolo%2C%20Riardo%20(CE)." target="_blank" rel="noopener">Aggiungi a Google Calendar</a>
+<a class="btn alt" href="#rsvp">Conferma la presenza</a>
+</div>
+</div></section>
+
+<section id="luogo" class="band"><div class="wrap two">
+<div>
+<h2>Il Refolo, tra i noccioleti</h2>
+<p class="lead">Una tenuta in collina sopra Riardo, in provincia di Caserta, circondata da noccioleti e con il Monte Maggiore di fronte. Ci ha emozionati dalla prima volta che l'abbiamo vista, e le nocciole non sono un caso: sono un segno di appartenenza alla nostra terra, che vogliamo accanto a noi in questo giorno.</p>
+<ul class="facts">
+<li>Ingresso alle 18:00</li>
+<li>Riardo (CE), nell'Alto Casertano</li>
+<li>Arrivate qualche minuto prima, così ci godiamo il tramonto insieme</li>
+</ul>
+<div class="btns"><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=41.268528%2C14.119546" target="_blank" rel="noopener">Portami lì</a><a class="btn alt" href="https://www.google.com/maps/search/?api=1&amp;query=41.268528%2C14.119546" target="_blank" rel="noopener">Vedi sulla mappa</a></div>
+</div>
+<div>
+<div class="road">
+<div class="step"><i>A1</i><b>In auto</b><span>Autostrada A1 Napoli–Roma: potete uscire a <strong>Capua</strong> (scelta consigliata) oppure a Caianello, poi seguite le indicazioni per Riardo.</span></div>
+</div>
+<p class="note">Il giorno prima controllate il percorso con il navigatore.</p>
+</div>
+</div></section>
+
+<section id="info" class="band"><div class="wrap">
+<h2>Info pratiche</h2>
+<div class="info">
+<div><h3>Sera in collina</h3><p>A metà settembre le serate in collina possono rinfrescare: uno scialle o una giacca leggera non guastano. Del resto il nome dice tutto: il «refolo» (non comune rìfolo) è un improvviso soffio di vento, intermittente ma di direzione costante. Un po' come noi due.</p></div>
+<div><h3>Parcheggio</h3><p>La struttura è dotata di parcheggio: arrivate tranquilli, il posto per la macchina c'è.</p></div>
+<div><h3>Cena in giardino</h3><p>Ceneremo all'aperto, in giardino, sul prato: vi sconsigliamo i tacchi altissimi, a meno che non vogliate aiutarci ad arare il prato.</p></div>
+</div>
+</div></section>
+
+<section id="lista" class="band"><div class="wrap">
+<h2>Lista nozze</h2>
+<p class="lead">Il regalo più bello sarà sicuramente la vostra presenza in questo giorno speciale, ma se volete farci un piccolo dono, potete contribuire come meglio preferite. Per chi volesse, vi riportiamo anche il nostro IBAN.</p>
+<div class="iban">
+<div><small>Intestatario</small><strong>Vincenza Napolitano</strong></div>
+<div><small>IBAN</small><strong class="code" id="iban">IT20 K360 8105 1382 9309 1093 101</strong></div>
+<button class="btn" type="button" id="copyIban">Copia IBAN</button>
+<p id="ibanMsg" aria-live="polite"></p>
+</div>
+</div></section>
+
+<section id="rsvp" class="band"><div class="wrap">
+<h2>Ci sarai?</h2>
+<p class="must"><span>Importantissimo</span><em>Vi preghiamo di confermare la vostra presenza <b>entro il 17 agosto 2027</b>.</em></p>
+<p class="lead">Compila qui sotto: prepariamo un messaggio già pronto da mandarci su WhatsApp. Nessun dato viene salvato su questa pagina.</p>
+<form id="f" novalidate>
+<label>Nome e cognome<input id="nome" name="nome" autocomplete="name" placeholder="Es. Maria Rossi" required></label>
+<div class="full"><span style="font-weight:800;font-size:15px">Ci sarai?</span>
+<div class="seg" role="radiogroup">
+<label><input type="radio" id="si" name="ci" value="si" checked> Sì, ci sarò!</label>
+<label><input type="radio" id="forse" name="ci" value="forse"> Ancora non lo so</label>
+<label><input type="radio" id="no" name="ci" value="no"> Purtroppo no</label>
+</div></div>
+<label>Adulti<select id="adulti">
+<option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+<label>Bambini<select id="bimbi"><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+<label class="full">Allergie o intolleranze<input id="allergie" placeholder="Es. celiachia, niente frutta secca"></label>
+<label class="full">Un messaggio per noi<textarea id="nota" placeholder="Facoltativo"></textarea></label>
+<div class="full btns" style="margin-top:0">
+<button class="btn" type="submit">Prepara il messaggio</button>
+</div>
+<div class="full" id="res" hidden>
+<pre id="out"></pre>
+<div class="btns">
+<a class="btn" id="wa" href="#" target="_blank" rel="noopener">Invia su WhatsApp</a>
+<button class="btn alt" type="button" id="copy">Copia testo</button>
+</div>
+<p id="msg" aria-live="polite"></p>
+</div>
+</form>
+</div></section>
+
+<section id="foto" class="band"><div class="wrap two">
+<div>
+<h2>Le vostre foto</h2>
+<p class="lead">In questo spazio potrete usare il link qui sotto per caricare tutte le vostre foto, così rivivremo insieme i bei momenti di questo giorno indimenticabile.</p>
+</div>
+<div class="photo">
+<small>Codice per l'accesso</small>
+<strong class="code">xxxxx</strong>
+<a class="btn" href="https://www.wedshoots.com/it?albumId=IT4354bd8c" target="_blank" rel="noopener">Carica le foto su WedShoots</a>
+</div>
+</div></section>
+
+<section id="dormire" class="band"><div class="wrap">
+<h2>Dove dormire</h2>
+<p class="lead">Riardo è un paese piccolo: quasi tutte le strutture sono nei comuni vicini. Settembre è un mese pieno, quindi prenotate presto.</p>
+<div class="hotels" id="hotels"></div>
+<p class="note">Strutture trovate sui portali di prenotazione: verificate prezzi, disponibilità e recensioni prima di prenotare. La barra indica il tempo in auto da Riardo, stimato.</p>
+</div></section>
+
+<footer class="band"><span class="hand">Enza &amp; Gennaro · 17.09.2027</span><p>Ci vediamo il 17/09/2027</p></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+// countdown (local dates)
+const now=new Date(),today=new Date(now.getFullYear(),now.getMonth(),now.getDate()),day=new Date(2027,8,17);
+const d=Math.round((day-today)/864e5);
+$('days').textContent=d>0?d:(d===0?'Oggi!':'Sposati');
+$('dlabel').textContent=d>1?'giorni':(d===1?'giorno':'');
+
+// hazel grove rows
+const rows=[[560,.55,22,'#4f7d3f'],[585,.7,18,'#4a7a3a'],[612,.85,15,'#457236'],[642,1.05,12,'#3e6a31']];
+let g='';
+rows.forEach(([y,s,n,c],r)=>{const step=1260/n;for(let i=0;i<n;i++){const x=i*step+(r%2?step/2:0)-30;
+g+=`<g transform="translate(${x.toFixed(0)} ${y}) scale(${s})"><rect x="-4" y="-6" width="8" height="18" fill="#6b4b33"/><circle cx="-16" cy="-22" r="22" fill="${c}"/><circle cx="16" cy="-22" r="22" fill="${c}"/><circle cx="0" cy="-40" r="24" fill="#6a9a4c"/><circle cx="-6" cy="-46" r="9" fill="#86b862" opacity=".8"/></g>`;}});
+$('grove').innerHTML=g;
+
+// hotels
+const H=[
+['Il Casale di Riardo','Riardo','Luxury B&B, l\'unica struttura in paese sui portali.',3],
+['Hotel Rosso di Sera','Pietramelara','Piccolo hotel con camere climatizzate, ristorante e terrazza.',10],
+['Hotel Ascot','Montano, Caianello','Vicino all\'uscita A1 Caianello, colazione inclusa e parcheggio.',15],
+['Re di Cuori Hotel','Caianello','Hotel con ristorante, bar e giardino, camere con vista.',15],
+['La Masseriola Agriturismo','Caianello','Agriturismo con piscina all\'aperto e ristorante.',15],
+['i Cacciagalli Wine Resort','Teano','Masseria storica tra le vigne, piscina stagionale e bici.',20],
+['Grand Hotel Vanvitelli','Caserta','Grande hotel in zona Caserta, per chi vuole anche visitare la città.',40]];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+$('hotels').innerHTML=H.map(([n,w,t,m])=>`<article class="hotel"><h3>${esc(n)}</h3><span class="where">${esc(w)}</span><p>${esc(t)}</p>
+<div class="min"><span>Da Riardo</span><span>circa ${m} min</span></div><div class="bar"><div style="width:${Math.round(m/40*100)}%"></div></div>
+<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(n+' '+w)}" target="_blank" rel="noopener">Vedi sulla mappa</a></article>`).join('');
+
+// IBAN copy
+$('copyIban').addEventListener('click',async()=>{
+ try{await navigator.clipboard.writeText('IT20K3608105138293091093101');$('ibanMsg').textContent='IBAN copiato.'}
+ catch(err){$('ibanMsg').textContent='Non riesco a copiare: selezionate l\'IBAN qui sopra e copiatelo a mano.'}
+});
+
+// RSVP → WhatsApp text
+let text='';
+$('f').addEventListener('submit',e=>{
+ e.preventDefault();
+ const nome=$('nome').value.trim();
+ if(!nome){$('nome').focus();$('nome').setCustomValidity('Scrivi il tuo nome');$('nome').reportValidity();return}
+ $('nome').setCustomValidity('');
+ const ci=document.querySelector('input[name=ci]:checked').value;
+ const risp={si:'Ci sarò! 🎉',forse:'Non lo so ancora, vi faccio sapere presto.',no:'Purtroppo non potrò esserci.'}[ci];
+ text=`Ciao Enza e Gennaro! Sono ${nome}.\nMatrimonio del 17/09/2027: ${risp}`;
+ if(ci!=='no')text+=`\nAdulti: ${$('adulti').value} · Bambini: ${$('bimbi').value}`;
+ const a=$('allergie').value.trim(),n=$('nota').value.trim();
+ if(a)text+=`\nAllergie/intolleranze: ${a}`;
+ if(n)text+=`\n${n}`;
+ $('out').textContent=text;
+ $('wa').href='https://wa.me/?text='+encodeURIComponent(text);
+ $('res').hidden=false;$('msg').textContent='Scegli la chat di Enza o Gennaro e invia.';
+});
+$('copy').addEventListener('click',async()=>{
+ try{await navigator.clipboard.writeText(text);$('msg').textContent='Testo copiato: incollalo in chat.'}
+ catch(err){$('msg').textContent='Non riesco a copiare: seleziona il testo qui sopra e copialo a mano.'}
+});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
